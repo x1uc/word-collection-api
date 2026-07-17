@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "word-collection-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-14",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "word-collection-db",
+      "database_id": "a381ad3a-518a-4abc-8c34-c67df2993747",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
